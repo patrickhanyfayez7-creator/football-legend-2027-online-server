@@ -1,0 +1,10 @@
+{
+  "name": "football-legend-2027-online-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket matchmaking and relay server for Football Legend 2027 cross-platform friendly matches",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "check": "node --check server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"ws": "^8.18.3"}
+}

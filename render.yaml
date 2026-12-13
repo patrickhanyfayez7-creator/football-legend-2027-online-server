@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: football-legend-2027-online
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
